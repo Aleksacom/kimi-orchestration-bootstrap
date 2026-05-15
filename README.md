@@ -119,8 +119,7 @@ Same mental model across all three. Pick whichever matches your tool.
 
 I'm a business analyst in banking-sector IT — not a developer. When AI coding tools made it possible for me to build my own projects, I loved the speed but kept losing control. The AI would change things I didn't understand. Decisions got re-debated. Mistakes compounded.
 
-This kit is what I built for myself, refined through real Kimi CLI sessions on a production crypto-briefing project. Every failure mode the imperative-mode `AGENTS.md` prevents was discovered the hard way first. Sharing freely so others can skip the painful learning curve.
-
+This kit is what I built for myself, refined through real Kimi CLI sessions on an ongoing production project. Every failure mode the imperative-mode `AGENTS.md` prevents was discovered the hard way first. Sharing freely so others can skip the painful learning curve.
 ## License
 
 MIT — free to use, fork, modify, redistribute. See [LICENSE](LICENSE).
